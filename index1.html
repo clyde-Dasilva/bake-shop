@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 	<title>Bakers World</title>
 	<link rel="stylesheet" type="text/css" href="css/style.css">
@@ -12,34 +12,31 @@
 <header>
 	<nav>
 		<div class="row clearfix">
-			<img src="image/logo.png" class="logo">
+			<img src="image/logo.png" class="logo" alt="Bakers World">
+			<button type="button" class="threedots" aria-label="Menu" aria-expanded="false" aria-controls="check-class" onclick="slideshow(this)"><i class="fa fa-bars" aria-hidden="true"></i></button>
 			<ul class="main-nav animated slideInDown" id="check-class">
-				<li><a href="https://www.allrecipes.com/recipes/" target="_blank">RECIPIES</a></li>
-				<li><a href="https://www.open.edu/openlearn/body-mind/health/health-studies/download-free-recipe-cards">DOWNLOADS RECIPIES</a></li>
-				<li><a href="/root/Desktop/project/golu1234/login.html" target="_blank">SIGN UP</a></li>
+				<li><a href="https://www.allrecipes.com/recipes/" target="_blank">RECIPES</a></li>
+				<li><a href="https://www.open.edu/openlearn/body-mind/health/health-studies/download-free-recipe-cards">DOWNLOAD RECIPES</a></li>
+				<li><a href="login.html" target="_blank">SIGN UP</a></li>
 			</ul>
-			<a href="#" class="threedots" onclick="slideshow()"> <i class="fa fa-bars"></i> </a>
 		</div>
 	</nav>
 	<div class="main-content-header">
-		<H1>WELCOME TO THE <span class="colorchange">BAKE SHOP</span><br>
+		<H1>WELCOME TO THE BAKE SHOP<br>
 		    THE PLACE WHERE U LEARN TO BAKE LOVELY PASTRIES.</H1>
 
-		<h3>Description:<h3>FROM START TO FINISH, WE PUT CARE INTO EVERY PART OF THE PROCESS. FROM BRAINSTORMING, UNTIL ADDING THE FINAL DETAILS, WE CONSIDER YOUR PERSONALITY AND CATER TO THE EVENT. 
+		<h2>Description:</h2>
+		<p>FROM START TO FINISH, WE PUT CARE INTO EVERY PART OF THE PROCESS. FROM BRAINSTORMING, UNTIL ADDING THE FINAL DETAILS, WE CONSIDER YOUR PERSONALITY AND CATER TO THE EVENT. 
 OUR CUSTOMERS BECOME OUR FAMILY, AND WE MAKE SURE EVERYONE FEELS AT HOME THE MINUTE THEY STEP INTO OUR CAFE. 
-WE CAN'T WAIT TO DO WHAT WE LOVE TO DO (AND DO WELL)...FOR YOU</h3></h3>
+WE CAN'T WAIT TO DO WHAT WE LOVE TO DO (AND DO WELL)...FOR YOU</p>
 		<a href="https://www.youtube.com/channel/UCfC0t6NSs4QrjrqD4NTtFjw" target="_blank" class="btn btn-full">START To BAKE.<br>youtube</a>
 		<a href="https://www.youtube.com/channel/UCvM1hVcRJmVWDtATYarC0KA" target="_blank" class="btn btn-half">MORE VIDEO ABOUT BAKING.<br>youtube</a>
 	</div>
 </header>
 <script type="text/javascript">
-	function slideshow(){
-		var x= document.getElementById('check-class');
-		if(x.style.display === "none"){
-			x.style.display="block";
-		}else{
-			x.style.display="none";
-		}
+	function slideshow(button){
+		var open = document.getElementById('check-class').classList.toggle('open');
+		button.setAttribute('aria-expanded', open);
 	}
 </script>
 </body>

@@ -12,22 +12,18 @@ body
 #login-box
 {
     position: relative;
+    display: flex;
     margin: 5% auto;
-    height: 400px;
-    width: 600px;
+    max-width: 600px;
     background: #fff;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
 }
 
 .left-box
 {
-    position: absolute;
-    top: 0;
-    left: 0;
+    flex: 1;
     box-sizing: border-box;
     padding: 40px;
-    width: 300px;
-    height: 400px;    
 }
 
 h1
@@ -37,7 +33,14 @@ h1
     font-size: 28px;
 }
 
+label
+{
+    color: #595959;
+    font-size: 14px;
+}
+
 input[type="text"],
+input[type="email"],
 input[type="password"]
 {
     display: block;
@@ -47,8 +50,7 @@ input[type="password"]
     width: 220px;
     height: 32px;
     border: none;
-    outline: none;
-    border-bottom: 1px solid #aaa;
+    border-bottom: 1px solid #767676;
     font-family: sans-serif;
     font-weight: 400;
     font-size: 15px;
@@ -60,7 +62,7 @@ input[type="submit"]
     margin-bottom: 28px;
     width: 120px;
     height: 32px;
-    background: #f44336;
+    background: #d32f2f;
     border: none;
     border-radius: 2px;
     color: #fff;
@@ -75,19 +77,15 @@ input[type="submit"]
 input[type="submit"]:hover,
 input[type="submit"]:focus
 {
-    background: #ff5722;
+    background: #b71c1c;
     transition: 0.2s ease;
 }
 
 .right-box
 {
-    position: absolute;
-    top: 0;
-    right: 0;
+    flex: 1;
     box-sizing: border-box;
     padding: 40px;
-    width: 300px;
-    height: 400px;
     background-image: url(image1.jpg);
     background-size: cover;
     background-position: center;
@@ -96,13 +94,14 @@ input[type="submit"]:focus
 .or
 {
     position: absolute;
-    top: 180px;
-    left: 280px;
+    top: calc(50% - 20px);
+    left: calc(50% - 20px);
     width: 40px;
     height: 40px;
     background: #efefef;
     border-radius: 50%;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+    color: #595959;
     line-height: 40px;
     text-align: center;
 }
@@ -118,29 +117,31 @@ input[type="submit"]:focus
 }
 
 
-.Facebook{
-    background-color: transparent;
-    color: #bf55ec;
-    margin-right: 15px;
-    border: 1px solid #bf55ec;
+.right-box .btn
+{
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 10px 16px;
+    background: #fff;
+    color: #581845;
 }
-.Facebook:hover{
-    background-color: #581845;
+
+.right-box .btn:hover
+{
+    background: #581845;
+    color: #fff;
 }
-.Twitter{
-    background-color: transparent;
-    color: #bf55ec;
-    border: 1px solid #bf55ec;
-}
-.Twitter:hover{
-    background-color: #581845;
-}
-.Instagram{
-    background-color: transparent;
-    color: #bf55ec;
-    border: 1px solid #bf55ec;
-    margin-right: 30px;
-}
-.Instagram:hover{
-    background-color: #581845;
+
+@media (max-width: 640px)
+{
+    #login-box
+    {
+        flex-direction: column;
+    }
+
+    .or
+    {
+        position: static;
+        margin: 0 auto 20px;
+    }
 }
